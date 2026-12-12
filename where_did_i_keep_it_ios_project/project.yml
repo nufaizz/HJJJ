@@ -1,0 +1,19 @@
+name: WhereDidIKeepIt
+options:
+  bundleIdPrefix: com.wheredidikeepit
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  WhereDidIKeepIt:
+    type: application
+    platform: iOS
+    sources:
+      - path: WhereDidIKeepIt
+    resources:
+      - path: WhereDidIKeepIt/Resources/index.html
+    settings:
+      base:
+        INFOPLIST_FILE: WhereDidIKeepIt/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.wheredidikeepit.app
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
